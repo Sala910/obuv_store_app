@@ -1,0 +1,11 @@
+from app.models.category import Category  # noqa: F401
+from app.models.manufacturer import Manufacturer  # noqa: F401
+from app.models.order import Order  # noqa: F401
+from app.models.order_item import OrderItem  # noqa: F401
+from app.models.order_status import OrderStatus  # noqa: F401
+from app.models.pickup_point import PickupPoint  # noqa: F401
+from app.models.product import Product  # noqa: F401
+from app.models.role import Role  # noqa: F401
+from app.models.supplier import Supplier  # noqa: F401
+from app.models.unit import Unit  # noqa: F401
+from app.models.user import User  # noqa: F401
