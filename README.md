@@ -1,6 +1,6 @@
 # Магазин обуви
 
-[![Maintainability](PASTE_YOUR_CODE_CLIMATE_BADGE_HERE)](PASTE_YOUR_CODE_CLIMATE_PROJECT_LINK_HERE)
+[![Maintainability](https://qlty.sh/gh/Sala910/projects/obuv_store_app/maintainability.svg)](https://qlty.sh/gh/Sala910/projects/obuv_store_app)
 
 Приложение для автоматизации работы магазина обуви.  
 Проект разработан на **Python**, **PySide6** и **SQLite**.
